@@ -44,6 +44,7 @@ Over the past two years, I've worked in the innovation area of a Guatemalan bank
 |---|---|
 | 🔬 [**Quantum Walks & Option Pricing**](https://repositorio.uvg.edu.gt/handle/123456789/6893) | Thesis research applying quantum walks to binomial models for derivatives valuation (full text, open access) |
 | 🕸️ [**Twitter Network Analysis**](https://github.com/PabloSHerrera/Twitter-Network-Analysis) | Community detection (Louvain, Q ≈ 0.43), centrality analysis, and sentiment analysis on 5,596 tweets about traffic in Guatemala |
+| 🚲 [**EcoBici Station Network Analysis**](https://github.com/PabloSHerrera/Station-Network-Analysis) | Cleaned bike-sharing trip data, identified key stations with network centrality metrics, and clustered stations by their characteristics |
 | 🧭 [**AI Search and Heuristics**](https://github.com/PabloSHerrera/AI-Search-and-Heuristics) | BFS, DFS, Greedy Best-First and A* on 128×128 mazes; A* with Manhattan distance explores up to 95% fewer nodes than BFS |
 | 📈 [**Guatemala Fuel Forecasting**](https://github.com/PabloSHerrera/Guatemala-Fuel-Forecasting) | Time series analysis and ARIMA forecasting of fuel data in Guatemala |
 | ⚡ [**Spark ML Pipelines**](https://github.com/PabloSHerrera/Spark-ML-Pipelines) | Classification and regression pipelines with PySpark MLlib in a Dockerized environment |
