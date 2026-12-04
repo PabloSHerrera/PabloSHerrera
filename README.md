@@ -11,7 +11,7 @@ I work at the intersection of **mathematics, artificial intelligence, and quanti
 **MSc in Computational Finance** — University of Padova, Italy *(2026 – present)*
 
 **B.Sc. in Applied Mathematics** — Universidad del Valle de Guatemala
-Thesis: *Quantum Walks Applied to Quantum Binomial Models for Option Pricing*. The research explores how quantum walks, the quantum analogue of classical random walks, can be used to build binomial-type models for derivatives valuation, connecting quantum computing theory with financial mathematics.
+Thesis: [*Quantum Walks Applied to Quantum Binomial Models for Option Pricing*](https://repositorio.uvg.edu.gt/handle/123456789/6893) *(written in Spanish, open access)*. The research explores how quantum walks, the quantum analogue of classical random walks, can be used to build binomial-type models for derivatives valuation, connecting quantum computing theory with financial mathematics.
 
 ---
 
@@ -42,7 +42,7 @@ Over the past two years, I've worked in the innovation area of a Guatemalan bank
 
 | Project | Description |
 |---|---|
-| 🔬 **Quantum Walks & Option Pricing** | Thesis research applying quantum walks to binomial models for derivatives valuation |
+| 🔬 [**Quantum Walks & Option Pricing**](https://repositorio.uvg.edu.gt/handle/123456789/6893) | Thesis research applying quantum walks to binomial models for derivatives valuation (full text, open access) |
 | 🕸️ [**Twitter Network Analysis**](https://github.com/PabloSHerrera/Twitter-Network-Analysis) | Community detection (Louvain, Q ≈ 0.43), centrality analysis, and sentiment analysis on 5,596 tweets about traffic in Guatemala |
 | 🧭 [**AI Search and Heuristics**](https://github.com/PabloSHerrera/AI-Search-and-Heuristics) | BFS, DFS, Greedy Best-First and A* on 128×128 mazes; A* with Manhattan distance explores up to 95% fewer nodes than BFS |
 | 📈 [**Guatemala Fuel Forecasting**](https://github.com/PabloSHerrera/Guatemala-Fuel-Forecasting) | Time series analysis and ARIMA forecasting of fuel data in Guatemala |
@@ -79,3 +79,4 @@ Long term, I want to build a career in Europe and create bridges that help young
 I'm always open to connecting with researchers, quants, and professionals in finance, AI, and applied mathematics, especially in Italy and across Europe.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pablosebas)
+[![Thesis](https://img.shields.io/badge/Thesis-Quantum%20Walks%20for%20Option%20Pricing-0F5C63?style=for-the-badge)](https://repositorio.uvg.edu.gt/handle/123456789/6893)
