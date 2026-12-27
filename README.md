@@ -1,27 +1,31 @@
 # Pablo Sebastian Herrera
 
-**Applied mathematician · MSc student in Computational Finance, University of Padua**
+**Quantitative Finance · Applied Mathematics · Machine Learning**
 
-I use mathematics and programming to understand financial data. I am looking for a junior or internship role in quantitative finance.
+Mathematical models for financial markets, built in Python and tested on real data.
+
+Applied mathematician with two years in banking innovation, now studying the MSc in Computational Finance at the University of Padua. Based in Italy and open to quant internships and junior roles.
 
 ## Selected projects
 
-- **[NVIDIA Weekly Returns](https://github.com/PabloSHerrera/nvidia-time-series)** · Python. Can past returns predict future ones? Four ARMA models tested on 52 weeks of unseen data. None significantly beat a constant forecast. *Team of four.*
-- **[Commodity Price Prediction](https://github.com/PabloSHerrera/Kaggle-Exploratory-Data-Analysis)** · Python. Random Forest, XGBoost and a neural network compared on a Kaggle challenge. *Team of four, I built the neural network (GRU) and the final dashboard.*
-- **[Galton Board](https://github.com/PabloSHerrera/galton-board-simulation)** · Python. One million simulated drops compared with the exact probabilities from a Markov chain.
-- **[EcoBici Network](https://github.com/PabloSHerrera/Station-Network-Analysis)** · Python. The most important stations of a bike-sharing system, found with network analysis.
+- **[NVIDIA Weekly Returns](https://github.com/PabloSHerrera/nvidia-time-series)** · Can past returns predict the next ones? Time series models put to the test on a full year of unseen data.
+- **[Commodity Price Prediction](https://github.com/PabloSHerrera/Kaggle-Exploratory-Data-Analysis)** · Machine learning against the market. Random Forest, XGBoost and a neural network, with an interactive dashboard.
+- **[Galton Board](https://github.com/PabloSHerrera/galton-board-simulation)** · One million simulated drops against the exact probabilities of a Markov chain.
+- **[EcoBici Network](https://github.com/PabloSHerrera/Station-Network-Analysis)** · The key stations of a city's bike-sharing system, found with network analysis.
 
-## Thesis
+## Research
 
-**[Quantum Walks for Option Pricing](https://repositorio.uvg.edu.gt/handle/123456789/6893)** (in Spanish). Why a quantum binomial model gives the same prices as the classical one, and what would have to change for it to differ.
+**[Quantum Walks for Option Pricing](https://repositorio.uvg.edu.gt/handle/123456789/6893)** · Where quantum computing meets the binomial model. Bachelor's thesis, in Spanish.
 
 ## Experience
 
-**Two years in banking innovation at a Guatemalan bank**
+**Banking innovation · Guatemala, 2024 to 2026**
 
-- **AI:** built an AI agent prototype that answers questions about financial bulletins, and raised its accuracy from 48% to 92%.
-- **Market research:** benchmarked the products and business models of other banks, and presented what to adopt and why.
-- **Digital transformation:** trained employees in data and AI tools through more than 10 workshops.
+Two years helping one of Guatemala's banks explore new technology and business models, from the first research to working prototypes.
+
+- **AI agents** · Prototypes on Microsoft Azure for financial bulletins, audit tracking, legal documents, customer service and sales. Coordination of a company-wide AI competition that started with 100 employees and ended with seven agents built by the teams.
+- **Market research** · Benchmarking of banking and fintech products, and a statistical study of young Guatemalans that helped shape the bank's new youth programme.
+- **Training** · Hands-on workshops that brought data and AI tools into daily work, with sessions of up to 300 employees. Topics included Excel, Power BI, Power Apps, KNIME and Microsoft Copilot.
 
 ## Tools
 
