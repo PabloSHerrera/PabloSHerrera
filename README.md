@@ -2,9 +2,8 @@
 
 **Quantitative Finance · Applied Mathematics · Machine Learning**
 
-Mathematical models for financial markets, built in Python and tested on real data.
-
-Applied mathematician with two years in banking innovation, now studying the MSc in Computational Finance at the University of Padua. Based in Italy and open to quant internships and junior roles.
+I am an applied mathematician with two years of experience in banking innovation, now pursuing an MSc in Computational Finance at the University of Padua. I turn data into decisions people can act on.
+Based in Italy and open to entry-level quant roles and internships.
 
 ## Selected projects
 
