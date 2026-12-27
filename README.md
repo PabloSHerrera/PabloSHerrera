@@ -1,4 +1,4 @@
-# Pablo Herrera
+# Pablo Sebastian Herrera
 
 **Applied mathematician · MSc student in Computational Finance, University of Padua**
 
