@@ -20,7 +20,7 @@ Based in Italy and open to entry-level quant roles and internships.
 
 **Banking innovation · Guatemala, 2024 to 2026**
 
-Two years helping one of Guatemala's banks explore new technology and business models, from the first research to working prototypes.
+Two years helping one of Guatemala's largest banks explore new technology and business models, from the first research to working prototypes.
 
 - **AI agents** · Prototypes on Microsoft Azure for financial bulletins, audit tracking, legal documents, customer service and sales. Coordination of a company-wide AI competition that started with 100 employees and ended with seven agents built by the teams.
 - **Market research** · Benchmarking of banking and fintech products, and a statistical study of young Guatemalans that helped shape the bank's new youth programme.
