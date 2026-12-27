@@ -7,7 +7,7 @@ I use mathematics and programming to understand financial data. I am looking for
 ## Selected projects
 
 - **[NVIDIA Weekly Returns](https://github.com/PabloSHerrera/nvidia-time-series)** · Python. Can past returns predict future ones? Four ARMA models tested on 52 weeks of unseen data. None significantly beat a constant forecast. *Team of four.*
-- **[Commodity Price Prediction](https://github.com/PabloSHerrera/Kaggle-Exploratory-Data-Analysis)** · Python. Random Forest, XGBoost and a neural network compared on a Kaggle challenge. XGBoost had the lowest error. *Team of four, I built the neural network (GRU) and the final dashboard.*
+- **[Commodity Price Prediction](https://github.com/PabloSHerrera/Kaggle-Exploratory-Data-Analysis)** · Python. Random Forest, XGBoost and a neural network compared on a Kaggle challenge. *Team of four, I built the neural network (GRU) and the final dashboard.*
 - **[Galton Board](https://github.com/PabloSHerrera/galton-board-simulation)** · Python. One million simulated drops compared with the exact probabilities from a Markov chain.
 - **[EcoBici Network](https://github.com/PabloSHerrera/Station-Network-Analysis)** · Python. The most important stations of a bike-sharing system, found with network analysis.
 
