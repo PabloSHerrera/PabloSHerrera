@@ -12,7 +12,7 @@ Based in Italy and open to entry-level quant roles and internships.
 - **[Galton Board](https://github.com/PabloSHerrera/galton-board-simulation)** · One million simulated drops against the exact probabilities of a Markov chain.
 - **[EcoBici Network](https://github.com/PabloSHerrera/Station-Network-Analysis)** · The key stations of a city's bike-sharing system, found with network analysis.
 
-## Research
+## Public Research
 
 **[Quantum Walks for Option Pricing](https://repositorio.uvg.edu.gt/handle/123456789/6893)** · Where quantum computing meets the binomial model. Bachelor's thesis, in Spanish.
 
